@@ -1,0 +1,14 @@
+{
+  "source_archive_verified_files": 24,
+  "prepared_trials": 42,
+  "recorded_air_trials": 0,
+  "pending_groups": 21,
+  "pytest": {
+    "tests": "65",
+    "failures": "0",
+    "errors": "0",
+    "skipped": "0"
+  },
+  "report_pages_word_render": 3,
+  "simulation_demo_seconds": 30.8
+}

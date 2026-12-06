@@ -1,0 +1,14 @@
+{
+  "source": "synthetic_software_demonstration",
+  "config": "Baseline",
+  "seed": 20261205,
+  "gain": 0.4,
+  "noise_std": 0.05,
+  "sent": "HELLO, ACOUSTIC 001!",
+  "prefix_samples": 23719,
+  "suffix_samples": 18137,
+  "sample_rate": 48000,
+  "decoded": "HELLO, ACOUSTIC 001!",
+  "start_sample": 23719,
+  "checksum_ok": true
+}

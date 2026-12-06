@@ -1,0 +1,9 @@
+* text=auto
+*.py text eol=lf
+Data/**/send.txt -text
+Data/**/rec.txt -text
+*.wav binary
+*.mp4 binary
+*.docx binary
+*.zip binary
+*.png binary

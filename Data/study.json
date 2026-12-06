@@ -1,0 +1,19 @@
+{
+  "texts": [
+    "HELLO, ACOUSTIC 001!",
+    "Lab #2: FSK test OK!"
+  ],
+  "distance_m": null,
+  "tx_device": "",
+  "rx_device": "",
+  "tx_volume": "",
+  "rx_gain": "",
+  "noise_device": "",
+  "noise_source": "",
+  "noise_position": "",
+  "noise_volume": {
+    "quiet": "off",
+    "mild": "",
+    "strong": ""
+  }
+}

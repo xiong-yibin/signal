@@ -1,0 +1,8 @@
+﻿config,order,symbol_ms,coding,coded_body_bits,packet_samples,theoretical_duration_s,error_free_payload_bps
+Baseline,2,10,none,168,88320,1.84,86.95652173913044
+A1,4,10,none,168,48000,1.0,160.0
+A2,8,10,none,168,34560,0.72,222.22222222222223
+B1,2,5,none,168,48000,1.0,160.0
+B2,2,20,none,168,168960,3.52,45.45454545454545
+C1,2,10,repeat3,504,249600,5.2,30.76923076923077
+C2,2,10,hamming74,294,148800,3.1,51.61290322580645
